@@ -2,10 +2,10 @@
  
 **A combinational 1-bit Arithmetic Logic Unit with AND, OR, XOR and ADD operations, verified in Icarus Verilog.**
  
-![Verilog](https://img.shields.io/badge/HDL-Verilog-blue)
-![Simulator](https://img.shields.io/badge/Simulator-Icarus%20Verilog-success)
-![Waveform](https://img.shields.io/badge/Waveform-VCD-orange)
-![Design](https://img.shields.io/badge/Design-Combinational-purple)
+![HDL: Verilog](assets/hdl.svg)
+![Simulator: Icarus Verilog](assets/simulator.svg)
+![Waveform: VCD](assets/waveform.svg)
+![Design: Combinational](assets/design.svg)
  
 `verilog` `alu` `digital-electronics` `vlsi` `rtl-design` `testbench`
  
