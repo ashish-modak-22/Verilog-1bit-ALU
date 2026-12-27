@@ -1,0 +1,175 @@
+$date
+	Sun Dec 27 23:33:10 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module alu_1bit_tb $end
+$var wire 1 ! ZERO $end
+$var wire 1 " RESULT $end
+$var wire 1 # Cout $end
+$var reg 1 $ A $end
+$var reg 1 % B $end
+$var reg 1 & Cin $end
+$var reg 1 ' S0 $end
+$var reg 1 ( S1 $end
+$scope module uut $end
+$var wire 1 $ A $end
+$var wire 1 ) AND_OUT $end
+$var wire 1 % B $end
+$var wire 1 * CARRY $end
+$var wire 1 & Cin $end
+$var wire 1 # Cout $end
+$var wire 1 + OR_OUT $end
+$var wire 1 " RESULT $end
+$var wire 1 ' S0 $end
+$var wire 1 ( S1 $end
+$var wire 1 , SUM_OUT $end
+$var wire 1 - XOR_OUT $end
+$var wire 1 ! ZERO $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+1!
+$end
+#10
+1,
+1+
+1-
+1%
+#20
+0%
+1$
+#30
+0!
+1"
+1*
+0,
+1)
+0-
+1%
+#40
+1!
+0"
+0*
+0)
+0+
+0%
+0$
+1'
+#50
+0!
+1"
+1,
+1+
+1-
+1%
+#60
+0%
+1$
+#70
+1*
+0,
+1)
+0-
+1%
+#80
+1!
+0"
+0*
+0)
+0+
+0%
+0$
+0'
+1(
+#90
+0!
+1"
+1,
+1+
+1-
+1%
+#100
+0%
+1$
+#110
+1!
+0"
+1*
+0,
+1)
+0-
+1%
+#120
+0*
+0#
+0)
+0+
+0%
+0$
+1'
+#130
+0!
+1"
+1,
+1&
+#140
+1+
+1-
+0&
+1%
+#150
+1!
+1#
+0"
+1*
+0,
+1&
+#160
+0!
+0#
+1"
+0*
+1,
+0&
+0%
+1$
+#170
+1!
+0"
+1#
+1*
+0,
+1&
+#180
+1)
+0-
+0&
+1%
+#190
+0!
+1"
+1,
+1&
+#200
