@@ -115,8 +115,8 @@ flowchart TD
 ### Run the simulation
  
 ```bash
-git clone https://github.com/ashish-modak-22/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/ashish-modak-22/Verilog-1bit-ALU.git
+cd Verilog-1bit-ALU
  
 # Compile
 iverilog -o alu_sim src/alu_1bit.v testbench/alu_1bit_tb.v
