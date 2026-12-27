@@ -66,3 +66,79 @@ flowchart LR
 ```
  
 ---
+
+## ⚙ Operations
+ 
+| S1 | S0 | Operation | RESULT | Cout |
+|:-:|:-:|---|---|---|
+| 0 | 0 | AND | `A & B` | 0 |
+| 0 | 1 | OR | `A \| B` | 0 |
+| 1 | 0 | XOR | `A ^ B` | 0 |
+| 1 | 1 | ADD | `A ^ B ^ Cin` | `AB + BCin + ACin` |
+ 
+```mermaid
+flowchart TD
+    S{"S1 S0"}
+    S -->|00| A["AND"]
+    S -->|01| O["OR"]
+    S -->|10| X["XOR"]
+    S -->|11| D["ADD"]
+```
+ 
+---
+ 
+## 📂 Project Structure
+ 
+```text
+.
+├── src/
+│   └── alu_1bit.v          # ALU design
+├── testbench/
+│   └── alu_1bit_tb.v       # Testbench with 20 test cases
+├── simulation/
+│   └── alu_1bit.vcd        # Generated waveform
+├── assets/                 # README badge images
+├── screenshots/            # Project screenshots
+└── README.md
+```
+ 
+---
+ 
+## 🚀 Getting Started
+ 
+### Prerequisites
+ 
+- [Icarus Verilog](https://steveicarus.github.io/iverilog/) (`iverilog` and `vvp`)
+- [GTKWave](https://gtkwave.sourceforge.net/), optional, for viewing waveforms
+- Git
+ 
+### Run the simulation
+ 
+```bash
+git clone https://github.com/ashish-modak-22/<repo-name>.git
+cd <repo-name>
+ 
+# Compile
+iverilog -o alu_sim src/alu_1bit.v testbench/alu_1bit_tb.v
+ 
+# Simulate
+vvp alu_sim
+ 
+# View the waveform
+gtkwave simulation/alu_1bit.vcd
+```
+ 
+Run these commands from the project root, because the testbench writes to `simulation/alu_1bit.vcd`. If the `simulation` folder is missing, create it first.
+ 
+```mermaid
+flowchart LR
+    D["alu_1bit.v"] --> C["iverilog"]
+    T["alu_1bit_tb.v"] --> C
+    C --> E["alu_sim"]
+    E --> V["vvp"]
+    V --> O["Console table"]
+    V --> W["alu_1bit.vcd"]
+    W --> G["GTKWave"]
+```
+ 
+---
