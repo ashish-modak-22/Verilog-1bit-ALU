@@ -41,9 +41,7 @@ The ALU is the part of a processor that performs arithmetic and logic. This proj
 ### Screenshots
  
 ![Project screenshot 1](screenshots/Screenshot%202026-12-27%20233725.png)
- 
-![Project screenshot 2](screenshots/Screenshot%202026-12-27%20233819.png)
- 
+  
 ---
  
 ## 🏗 Architecture
