@@ -37,6 +37,14 @@ The ALU is the part of a processor that performs arithmetic and logic. This proj
 | `ZERO` | Output | 1 when `RESULT` is 0 |
  
 ---
+
+### Screenshots
+ 
+![Project screenshot 1](screenshots/Screenshot%202026-12-27%20233725.png)
+ 
+![Project screenshot 2](screenshots/Screenshot%202026-12-27%20233819.png)
+ 
+---
  
 ## 🏗 Architecture
  
@@ -174,13 +182,6 @@ S1 S0 | A B Cin | RESULT Cout ZERO
  
 > `ZERO` reflects only `RESULT`. In an addition such as 1 + 1 + 0, `ZERO` is 1 even though `Cout` is 1.
  
-### Screenshots
- 
-![Project screenshot 1](screenshots/Screenshot%202026-12-27%20233725.png)
- 
-![Project screenshot 2](screenshots/Screenshot%202026-12-27%20233819.png)
- 
----
  
 ## 💡 Applications
  
