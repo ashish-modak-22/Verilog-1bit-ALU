@@ -142,3 +142,68 @@ flowchart LR
 ```
  
 ---
+
+## 📊 Simulation Results
+ 
+The testbench applies all input combinations of `A` and `B` for the logic operations (with `Cin = 0`), and all combinations of `A`, `B` and `Cin` for ADD.
+ 
+```text
+S1 S0 | A B Cin | RESULT Cout ZERO
+-----------------------------------
+0  0  | 0 0  0  |   0      0     1
+0  0  | 0 1  0  |   0      0     1
+0  0  | 1 0  0  |   0      0     1
+0  0  | 1 1  0  |   1      0     0
+0  1  | 0 0  0  |   0      0     1
+0  1  | 0 1  0  |   1      0     0
+0  1  | 1 0  0  |   1      0     0
+0  1  | 1 1  0  |   1      0     0
+1  0  | 0 0  0  |   0      0     1
+1  0  | 0 1  0  |   1      0     0
+1  0  | 1 0  0  |   1      0     0
+1  0  | 1 1  0  |   0      0     1
+1  1  | 0 0  0  |   0      0     1
+1  1  | 0 0  1  |   1      0     0
+1  1  | 0 1  0  |   1      0     0
+1  1  | 0 1  1  |   0      1     1
+1  1  | 1 0  0  |   1      0     0
+1  1  | 1 0  1  |   0      1     1
+1  1  | 1 1  0  |   0      1     1
+1  1  | 1 1  1  |   1      1     0
+```
+ 
+> `ZERO` reflects only `RESULT`. In an addition such as 1 + 1 + 0, `ZERO` is 1 even though `Cout` is 1.
+ 
+### Screenshots
+ 
+![Project screenshot 1](screenshots/Screenshot%202026-12-27%20233725.png)
+ 
+![Project screenshot 2](screenshots/Screenshot%202026-12-27%20233819.png)
+ 
+---
+ 
+## 💡 Applications
+ 
+- Learning and teaching digital logic, multiplexing and full adders
+- A building block for 4-bit, 8-bit or wider ALUs
+- A starting point for FPGA and RTL design practice
+ 
+---
+ 
+## 🔮 Future Scope
+ 
+- [ ] Chain slices into an n-bit ripple-carry ALU
+- [ ] Add subtraction and more logic operations
+- [ ] Make the testbench self-checking
+- [ ] Synthesize and test on an FPGA
+ 
+---
+ 
+## 👤 Author
+ 
+**Ashish Modak**
+GitHub: [@ashish-modak-22](https://github.com/ashish-modak-22)
+ 
+⭐ If you find this project useful, consider giving it a star.
+
+ ---
